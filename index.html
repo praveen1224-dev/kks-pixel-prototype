@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<title>KK's Pixel — Photography & Cinematography Studio</title>
+<meta name="claude:search" content="Portfolio site for KK's Pixel, a photography and wedding film studio. Visitors filter galleries (portrait, wedding, fashion, food, college events), open a lightbox, watch wedding films on YouTube, read reviews, and enquire by form or WhatsApp. Editorial ivory, charcoal and gold look. Similar to a wedding photographer portfolio.">
+<meta name="description" content="KK's Pixel is a photography and cinematography studio for weddings, portraits, fashion, food and college events. View our portfolio and wedding films, then get in touch.">
+<meta property="og:title" content="KK's Pixel — Stories Worth Remembering">
+<meta property="og:description" content="Photography & films crafted to preserve your most meaningful moments.">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PhotographyBusiness","name":"KK's Pixel","description":"Wedding photography, wedding films, portrait, fashion, food and college event photography.","email":"hello@example.com","sameAs":[]}</script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{
+'warm-ivory':'#F7F5F0','charcoal-black':'#171717','muted-gold':'#B49A70','soft-grey':'#77736D','pure-white':'#FFFFFF',
+'primary':'var(--primary)','on-primary':'var(--on-primary)','secondary':'var(--secondary)','surface':'var(--surface)','on-surface':'var(--on-surface)',
+'surface-container-low':'var(--sc-low)','surface-container':'var(--sc)','surface-container-lowest':'var(--sc-lowest)','on-surface-variant':'var(--osv)','outline-variant':'var(--ov)',
+'surface-dark':'#171717','surface-dark-elevated':'#242424','on-surface-dark':'#F7F5F0','on-surface-dark-muted':'#ADABAA'},
+borderRadius:{none:'0',sm:'2px',DEFAULT:'2px',md:'4px',lg:'8px',full:'9999px'},
+spacing:{'gutter-xs':'4px','gutter-sm':'8px','gutter-md':'16px','gutter-lg':'24px','gutter-xl':'32px','section-sm':'64px','section-lg':'96px'},
+fontFamily:{display:['"Playfair Display"','Georgia','serif'],headline:['"Playfair Display"','Georgia','serif'],body:['Raleway','system-ui','sans-serif'],label:['Raleway','system-ui','sans-serif']},
+fontSize:{'display-lg':['72px',{lineHeight:'78px',letterSpacing:'-1.5px'}],'display-lg-mobile':['40px',{lineHeight:'46px',letterSpacing:'-.75px'}],'display-md':['56px',{lineHeight:'64px',letterSpacing:'-1px'}],'display-md-mobile':['32px',{lineHeight:'38px',letterSpacing:'-.5px'}],
+'headline-lg':['40px',{lineHeight:'48px',letterSpacing:'-.5px'}],'headline-lg-mobile':['28px',{lineHeight:'34px'}],'headline-md':['28px',{lineHeight:'36px',letterSpacing:'-.25px'}],'headline-sm':['22px',{lineHeight:'30px',fontWeight:'500'}],
+'body-lg':['18px',{lineHeight:'28px',letterSpacing:'.1px'}],'body-md':['15px',{lineHeight:'24px',letterSpacing:'.15px'}],'body-sm':['13px',{lineHeight:'20px',letterSpacing:'.2px'}],
+'label-lg':['13px',{lineHeight:'18px',letterSpacing:'1.5px',fontWeight:'600'}],'label-sm':['11px',{lineHeight:'16px',letterSpacing:'1.2px',fontWeight:'500'}]},
+transitionDuration:{'state-change':'200ms','surface-enter':'450ms','image-zoom':'700ms'},
+transitionTimingFunction:{'state-change':'ease-out','surface-enter':'cubic-bezier(.22,1,.36,1)','image-zoom':'cubic-bezier(.22,1,.36,1)'}}}};
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--surface:#F7F5F0;--on-surface:#171717;--sc-low:#F2F1EC;--sc:#E4E2DD;--sc-lowest:#fff;--osv:#5F5E5B;--ov:#C8C6C2;--secondary:#715B36;--primary:#171717;--on-primary:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--surface:#141311;--on-surface:#EFEBE3;--sc-low:#1b1a17;--sc:#26241f;--sc-lowest:#1d1b18;--osv:#A09A90;--ov:#3a3730;--secondary:#C9AE82;--primary:#EFEBE3;--on-primary:#141311}}
+:root[data-theme="dark"]{--surface:#141311;--on-surface:#EFEBE3;--sc-low:#1b1a17;--sc:#26241f;--sc-lowest:#1d1b18;--osv:#A09A90;--ov:#3a3730;--secondary:#C9AE82;--primary:#EFEBE3;--on-primary:#141311}
+html,body{overflow-x:hidden}body{background:var(--surface)}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+#site-header{padding-top:env(safe-area-inset-top,0px)}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.h1{opacity:0;animation:up .9s cubic-bezier(.22,1,.36,1) forwards}.h2{opacity:0;animation:up .9s cubic-bezier(.22,1,.36,1) .18s forwards}.h3{opacity:0;animation:up .9s cubic-bezier(.22,1,.36,1) .36s forwards}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .9s,transform .9s cubic-bezier(.22,1,.36,1)}.rv.in{opacity:1;transform:none}
+#grid{transition:opacity .3s,transform .3s}#grid.fade{opacity:0;transform:translateY(10px)}
+.scrollcue:after{content:"";width:1px;height:56px;background:linear-gradient(#fff,transparent);animation:sc 2s infinite}
+@keyframes sc{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+#loader{transition:opacity .7s .3s,visibility 0s 1s}#loader.off{opacity:0;visibility:hidden}
+.err{color:#BA1A1A;font-size:12px;min-height:1em}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}.h1,.h2,.h3,.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-muted-gold selection:text-pure-white">
+<div id="loader" class="fixed inset-0 z-[100] bg-charcoal-black text-pure-white grid place-items-center font-headline italic text-headline-md">KK's Pixel</div>
+
+<header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-colors duration-surface-enter bg-transparent text-pure-white">
+ <div class="max-w-[1440px] mx-auto px-gutter-xl py-gutter-lg flex items-center justify-between">
+  <a href="#home" class="font-headline text-headline-sm tracking-wide uppercase">KK's Pixel</a>
+  <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl" id="nav"></nav>
+  <button id="mbtn" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-current"></button>
+ </div>
+ <div id="mmenu" class="hidden md:hidden bg-surface text-on-surface border-b border-outline-variant px-gutter-xl py-gutter-lg"><nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md" id="mnav"></nav></div>
+</header>
+
+<main>
+<section id="home" class="relative min-h-[100svh] flex items-end pb-section-lg pt-32 overflow-hidden bg-surface-dark text-pure-white">
+ <img id="heroimg" class="absolute inset-0 w-full h-full object-cover" alt="Placeholder: bride and groom walking through a sunlit cypress colonnade at golden hour">
+ <div class="absolute inset-0 bg-gradient-to-t from-charcoal-black/80 via-charcoal-black/35 to-charcoal-black/40"></div>
+ <div class="relative z-10 max-w-[1440px] w-full mx-auto px-gutter-xl">
+  <div class="max-w-3xl flex flex-col gap-gutter-lg">
+   <h1 class="font-display text-display-lg-mobile md:text-display-lg text-balance h1">Stories Worth Remembering.</h1>
+   <p class="font-body text-body-lg text-on-surface-dark max-w-xl text-pretty h2">Photography &amp; Films Crafted to Preserve Your Most Meaningful Moments.</p>
+   <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm h3">
+    <a href="#portfolio" class="inline-flex px-gutter-xl py-gutter-md bg-pure-white text-charcoal-black rounded-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-muted-gold hover:text-pure-white"><span class="font-label text-label-lg">Explore Our Work</span></a>
+    <a href="#contact" class="inline-flex px-gutter-xl py-gutter-md border border-pure-white rounded-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-pure-white hover:text-charcoal-black"><span class="font-label text-label-lg">Let’s Connect</span></a>
+   </div>
+  </div>
+ </div>
+ <a href="#portfolio" aria-label="Scroll to portfolio" class="scrollcue hidden lg:flex flex-col items-center gap-gutter-sm absolute right-gutter-xl bottom-gutter-xl z-10 font-label text-label-sm uppercase tracking-widest">Scroll</a>
+</section>
+
+<section id="portfolio" class="py-section-lg bg-surface text-on-surface">
+ <div class="max-w-[1440px] mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+  <div class="rv flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-lg">
+   <div class="flex flex-col gap-gutter-sm"><span class="font-label text-label-sm uppercase text-secondary tracking-widest">Selected Works</span>
+   <h2 id="ptitle" class="font-display text-display-md-mobile md:text-display-md">Curated Portfolio</h2></div>
+   <p id="pdesc" class="font-body text-body-md text-on-surface-variant max-w-md text-pretty"></p>
+  </div>
+  <div role="tablist" id="tabs" aria-label="Portfolio categories" class="flex flex-wrap items-center gap-x-gutter-lg gap-y-gutter-sm border-b border-outline-variant"></div>
+  <div id="grid"></div>
+  <div class="text-center"><a href="#contact" class="inline-flex px-gutter-xl py-gutter-md border border-on-surface rounded-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-primary hover:text-on-primary"><span class="font-label text-label-lg">Book Your Photography Session</span></a></div>
+ </div>
+</section>
+
+<section id="wedding-films" class="py-section-lg bg-surface-dark text-on-surface-dark">
+ <div class="max-w-[1440px] mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+  <div class="rv flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+   <div class="flex flex-col gap-gutter-sm"><span class="font-label text-label-sm uppercase text-muted-gold tracking-widest">Cinematography</span>
+   <h2 class="font-display text-display-md-mobile md:text-display-md text-pure-white text-balance">Wedding Films — Moments in Motion.</h2></div>
+   <p class="font-body text-body-md text-on-surface-dark-muted max-w-md text-pretty">Handcrafted narrative films scored to natural sound, vows, and unscripted emotion. Click any film to watch on YouTube.</p>
+  </div>
+  <div id="featured"></div>
+  <div id="films" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg pt-gutter-md"></div>
+  <div class="text-center"><a href="#contact" class="inline-flex px-gutter-xl py-gutter-md border border-pure-white rounded-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-pure-white hover:text-charcoal-black"><span class="font-label text-label-lg">Tell Us Your Story</span></a></div>
+ </div>
+</section>
+
+<section id="about" class="py-section-lg bg-surface text-on-surface">
+ <div class="max-w-[1440px] mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+  <div class="rv lg:col-span-6 overflow-hidden bg-surface-container"><img id="aboutimg" class="w-full aspect-[3/4] object-cover" loading="lazy" alt="Placeholder: photography and cinematography team preparing cameras in a sunlit loft studio"></div>
+  <div class="rv lg:col-span-6 lg:pl-gutter-xl flex flex-col gap-gutter-lg">
+   <span class="font-label text-label-sm uppercase text-secondary tracking-widest">About The Studio</span>
+   <h2 class="font-display text-display-md-mobile md:text-display-md">Our Story.</h2>
+   <div class="flex flex-col gap-gutter-md max-w-prose">
+    <p class="font-body text-body-lg text-pretty">We are a collective of photographers and filmmakers dedicated to quiet observation, natural light, and honest storytelling.</p>
+    <p class="font-body text-body-md text-on-surface-variant text-pretty">[Editable Studio Bio] Our creative journey began with a shared belief that the most enduring images are never forced. Whether documenting a wedding, composing a fashion series, styling a table, or capturing a college festival, we approach every frame with patience and intention.</p>
+    <p class="font-body text-body-md text-on-surface-variant text-pretty">Across weddings, portraits, fashion, food, and live events, our approach stays simple: step back, notice what is real, and make pictures that feel as vivid decades from now as they did that day.</p>
+   </div>
+   <div><a href="#contact" class="inline-flex px-gutter-xl py-gutter-md border border-on-surface rounded-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-primary hover:text-on-primary"><span class="font-label text-label-lg">Meet With Us</span></a></div>
+  </div>
+ </div>
+</section>
+
+<section id="archicraft" class="py-section-lg bg-surface-container-low text-on-surface border-y border-outline-variant">
+ <div class="max-w-[1440px] mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+  <div class="rv lg:col-span-5 flex flex-col gap-gutter-lg order-2 lg:order-1">
+   <span class="font-label text-label-sm uppercase text-secondary tracking-widest">Featured Division</span>
+   <h2 class="font-display text-display-lg-mobile md:text-display-lg">Archicraft</h2>
+   <p class="font-body text-body-lg text-on-surface-variant max-w-md text-pretty">[Editable Description] A dedicated editorial showcase and collaborative space — replace this with your own Archicraft story, vision, and offerings.</p>
+   <div><a href="#contact" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md bg-primary text-on-primary rounded-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-muted-gold hover:text-charcoal-black"><span class="font-label text-label-lg">Explore / Connect With Us</span><span id="arr0"></span></a></div>
+  </div>
+  <div class="rv lg:col-span-7 order-1 lg:order-2 overflow-hidden bg-surface-container"><img id="acimg" class="w-full aspect-[4/3] object-cover" loading="lazy" alt="Placeholder: minimalist sculpted archways in golden sunlight"></div>
+ </div>
+</section>
+
+<section id="reviews" class="py-section-lg bg-surface text-on-surface">
+ <div class="max-w-[1440px] mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+  <div class="rv flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+   <div class="flex flex-col gap-gutter-sm"><span class="font-label text-label-sm uppercase text-secondary tracking-widest">Client Reflections</span>
+   <h2 class="font-display text-display-md-mobile md:text-display-md">Kind Words From Our Clients.</h2></div>
+   <div class="flex gap-gutter-sm">
+    <button id="rp" type="button" aria-label="Previous client review" class="w-12 h-12 rounded-full border border-outline-variant bg-surface-container-lowest grid place-items-center hover:border-on-surface transition-colors duration-state-change"></button>
+    <button id="rn" type="button" aria-label="Next client review" class="w-12 h-12 rounded-full border border-outline-variant bg-surface-container-lowest grid place-items-center hover:border-on-surface transition-colors duration-state-change"></button>
+   </div>
+  </div>
+  <div class="border-y border-outline-variant py-gutter-xl"><div id="rslide" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center transition-opacity duration-surface-enter">
+   <div class="lg:col-span-2"><img id="ravatar" class="w-20 h-20 rounded-full object-cover border border-outline-variant" alt="Placeholder client portrait" loading="lazy"></div>
+   <blockquote id="rq" class="lg:col-span-7 font-headline text-headline-md text-pretty"></blockquote>
+   <div class="lg:col-span-3 flex flex-col gap-gutter-xs lg:items-end"><span id="rname" class="font-headline text-headline-sm"></span><span id="rcat" class="font-label text-label-sm uppercase text-secondary"></span></div>
+  </div></div>
+ </div>
+</section>
+
+<section id="contact" class="py-section-lg bg-surface-container-low text-on-surface">
+ <div class="max-w-[1440px] mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+  <div class="rv lg:col-span-5 flex flex-col justify-between gap-gutter-xl">
+   <div class="flex flex-col gap-gutter-md"><span class="font-label text-label-sm uppercase text-secondary tracking-widest">Inquiries &amp; Bookings</span>
+   <h2 class="font-display text-display-md-mobile md:text-display-md text-balance">Let’s Create Something Beautiful.</h2>
+   <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty">Share your date, location, and vision. Whether you are planning a wedding, a portrait or fashion shoot, or a college event, we would love to hear from you.</p></div>
+   <div class="flex flex-col gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+    <div class="flex flex-col gap-gutter-xs"><span class="font-label text-label-sm uppercase text-on-surface-variant">Direct Email</span><a id="cmail" class="font-headline text-headline-sm hover:text-secondary transition-colors duration-state-change break-all"></a></div>
+    <div class="flex flex-col gap-gutter-xs"><span class="font-label text-label-sm uppercase text-on-surface-variant">WhatsApp Studio Line</span><a id="cwa" target="_blank" rel="noopener noreferrer" class="font-headline text-headline-sm hover:text-secondary transition-colors duration-state-change"></a></div>
+   </div>
+  </div>
+  <div class="rv lg:col-span-7 bg-surface-container-lowest p-gutter-xl border border-outline-variant">
+   <form id="cf" novalidate class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg"></form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="bg-surface-dark text-on-surface-dark py-section-sm border-t border-surface-dark-elevated">
+ <div class="max-w-[1440px] mx-auto px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+  <div class="md:col-span-5 flex flex-col gap-gutter-md"><span class="font-headline text-headline-md text-pure-white uppercase tracking-wide">KK's Pixel</span>
+  <p class="font-body text-body-sm text-on-surface-dark-muted max-w-sm">Editorial photography and wedding cinematography crafted with natural light and timeless restraint.</p></div>
+  <div class="md:col-span-3 flex flex-col gap-gutter-sm" id="fnav"><span class="font-label text-label-sm uppercase text-muted-gold">Navigation</span></div>
+  <div class="md:col-span-4 flex flex-col gap-gutter-sm"><span class="font-label text-label-sm uppercase text-muted-gold">Connect</span>
+   <span id="fmail" class="font-body text-body-sm"></span><span id="fphone" class="font-body text-body-sm"></span><div id="soc" class="flex gap-gutter-md pt-gutter-sm"></div></div>
+ </div>
+ <div class="max-w-[1440px] mx-auto px-gutter-xl mt-gutter-xl pt-gutter-lg border-t border-surface-dark-elevated flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+  <span class="font-body text-body-sm text-on-surface-dark-muted">© 2026 KK's Pixel. All rights reserved.</span>
+  <span class="font-label text-label-sm uppercase text-on-surface-dark-muted">Photography &amp; Cinematography</span></div>
+</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Image preview" class="hidden fixed inset-0 z-[70] bg-charcoal-black/95 text-pure-white flex items-center justify-center p-gutter-md">
+ <button id="lbx" type="button" aria-label="Close image preview" class="absolute right-6 w-12 h-12 rounded-full border border-pure-white/40 grid place-items-center hover:border-muted-gold hover:text-muted-gold transition-colors" style="top:calc(1.5rem + env(safe-area-inset-top,0px))"></button>
+ <div class="max-w-4xl w-full flex flex-col items-center gap-gutter-md"><img id="lbi" alt="" class="max-h-[75vh] w-auto max-w-full object-contain">
+  <div class="text-center flex flex-col gap-gutter-xs"><span id="lbc" class="font-label text-label-sm uppercase text-muted-gold"></span><h3 id="lbt" class="font-headline text-headline-md"></h3></div></div>
+</div>
+
+<a id="wa" target="_blank" rel="noopener noreferrer" aria-label="Chat With Us on WhatsApp" class="group fixed right-6 z-40 flex items-center gap-gutter-sm" style="bottom:calc(1.5rem + env(safe-area-inset-bottom,0px))">
+ <span class="hidden md:block opacity-0 group-hover:opacity-100 transition-opacity duration-state-change bg-charcoal-black text-pure-white font-label text-label-sm uppercase px-gutter-md py-gutter-xs rounded-sm border border-muted-gold/50 pointer-events-none">Chat With Us</span>
+ <span class="w-14 h-14 rounded-full bg-charcoal-black text-pure-white border border-muted-gold grid place-items-center transition-transform duration-state-change group-hover:scale-105 group-hover:bg-muted-gold">
+  <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.100-1.300A10 10 0 1 0 12 2zm5.800 14.100c-.3.700-1.400 1.300-2 1.400-.5.100-1.200.1-1.900-.1-.4-.1-1-.3-1.700-.6-3-1.300-5-4.300-5.100-4.500-.1-.2-1.200-1.600-1.200-3.100s.8-2.200 1-2.500c.3-.3.600-.4.800-.4h.6c.2 0 .4 0 .7.500l.9 2.200c.1.200.1.300 0 .5l-.3.500-.4.500c-.1.200-.3.300-.1.600.2.300.8 1.300 1.600 2 1.100 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l1-1.200c.2-.3.400-.2.700-.1l2.100 1c.3.100.5.200.6.300.1.100.1.700-.2 1.400z"/></svg></span>
+</a>
+
+<script>
+/* ===== CONFIG — replace with KK's Pixel's real details ===== */
+const CONFIG={
+ whatsapp:"910000000000", // country code + number, no "+"
+ phoneLabel:"+91 00000 00000", email:"hello@example.com",
+ waMessage:"Hello! I came across your portfolio and would like to know more about your photography and cinematography services.",
+ filmUrl:"https://www.youtube.com/", // replace per film below with real YouTube links
+ social:{Instagram:"https://www.instagram.com/",YouTube:"https://www.youtube.com/",Facebook:"https://www.facebook.com/"},
+ films:[
+  {t:"Aurelia & Julian — Courtyard Sparklers",m:"Featured Film",d:"An intimate late-summer celebration filmed across three days of music and candlelight.",h:28,alt:"couple dancing under sparklers in a historic courtyard"},
+  {t:"Clara & Mateo",m:"Coastal Vows",h:200,alt:"couple exchanging vows on a coastal cliff at sunset"},
+  {t:"Sienna & Henri",m:"Estate Weekend",h:40,alt:"vintage convertible on a cypress estate road at dusk"},
+  {t:"Nadia & Liam",m:"Glasshouse",h:150,alt:"candlelit first dance inside a glasshouse"}],
+ reviews:[
+  {q:"[Placeholder Review] Every frame felt effortless and deeply personal. Watching our wedding film brought the entire weekend rushing back.",n:"Elena & Marcus R.",c:"Wedding Photography & Film"},
+  {q:"[Placeholder Review] Their eye for natural light and composition gave our seasonal fashion campaign an unmistakable editorial calm.",n:"Camille D.",c:"Fashion Photography"},
+  {q:"[Placeholder Review] From our menu shoot to our graduation gala, the studio delivered artistry and professionalism at every step.",n:"Devon K.",c:"Food & Event Photography"}]
+};
+/* Portfolio: set src to your own file (e.g. "images/wedding-olive-grove.jpg") to replace a placeholder */
+const CATS={all:["Curated Portfolio","An editorial archive spanning portraits, weddings, fashion campaigns, food, and campus milestones."],portrait:["Portrait Photography","Character-driven studio and natural-light portraits shaped by quiet observation and sculptural shadow."],wedding:["Wedding Photography","Unscripted celebrations, candid emotion, and timeless storytelling from morning light to midnight."],fashion:["Fashion Photography","Architectural silhouettes, tactile fabrics, and magazine-grade editorial direction."],food:["Food Photography","Atmospheric storytelling crafted for restaurants, chefs, and artisanal hospitality."],college:["College Events","Documentary coverage of cultural festivals, live performances, and graduation milestones."]};
+const LAB={portrait:"Portrait Photography",wedding:"Wedding Photography",fashion:"Fashion Photography",food:"Food Photography",college:"College Events"};
+const A={"3/4":[800,1067],"4/3":[1067,800],"1/1":[900,900],"16/9":[1280,720]};
+const P=[ // [cat,title,alt,aspect,span,hue,src]
+["portrait","Quiet Light — Studio Portrait","studio portrait of a woman in cream linen","3/4","md:col-span-5",30],
+["wedding","Olive Grove Candlelit Reception","candlelit outdoor wedding dinner under olive trees","4/3","sm:col-span-12",38],
+["fashion","Sculpted Gold & Cashmere","fashion editorial jewelry and cashmere study","1/1","sm:col-span-6",340],
+["portrait","The Sculptor’s Atelier","editorial portrait of an artist in a sunlit atelier","1/1","sm:col-span-6",20],
+["fashion","Travertine Steps — Silk & Shadow","fashion model in an ivory silk trench on travertine steps","3/4","md:col-span-4",350],
+["food","Artisan Table — Chiaroscuro","moody food photograph of sourdough, figs and burrata","3/4","md:col-span-4",18],
+["wedding","Twilight Vows Beneath White Florals","candid wedding couple laughing beneath a floral arch","3/4","md:col-span-4",48],
+["college","Annual Cultural Gala — Stage Spotlight","college cultural festival stage performance","4/3","md:col-span-5",215],
+["food","Morning Bistro — Espresso & Pastry","espresso and pastry on a travertine table","4/3","md:col-span-4",25],
+["college","Commencement — Golden Hour","graduating friends celebrating in golden light","3/4","md:col-span-3",42],
+["portrait","The Cellist — Arched Window","natural-light portrait of a cellist beside an arched window","16/9","md:col-span-12",33]];
+const $=(s,r=document)=>r.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function ph(h,a,i=0){const[w,t]=A[a];const x=20+i*37%60,y=15+i*23%50;
+ return"data:image/svg+xml,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${t}"><defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${h},32%,${36+i%3*6}%)"/><stop offset="1" stop-color="hsl(${h+30},28%,12%)"/></linearGradient><radialGradient id="b" cx="${x}%" cy="${y}%" r="55%"><stop offset="0" stop-color="hsl(${h+10},65%,78%)" stop-opacity=".7"/><stop offset="1" stop-color="hsl(${h},50%,50%)" stop-opacity="0"/></radialGradient></defs><rect width="100%" height="100%" fill="url(#a)"/><rect width="100%" height="100%" fill="url(#b)"/></svg>`)}
+const IC=(d,f)=>`<svg viewBox="0 0 24 24" class="w-6 h-6" ${f?'fill="currentColor"':'fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"'} aria-hidden="true"><path d="${d}"/></svg>`;
+const I={menu:"M4 7h16M4 12h16M4 17h16",x:"M6 6l12 12M18 6L6 18",r:"M5 12h14M13 6l6 6-6 6",l:"M19 12H5M11 6l-6 6 6 6",play:"M8 5v14l11-7z",ext:"M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"};
+/* nav */
+const L=[["home","Home"],["portfolio","Portfolio"],["wedding-films","Wedding Films"],["about","About"],["contact","Contact"]];
+$("#nav").innerHTML=L.map(([h,t])=>`<a href="#${h}" class="font-label text-label-lg uppercase hover:text-muted-gold transition-colors duration-state-change">${t}</a>`).join("");
+$("#mnav").innerHTML=L.map(([h,t],i)=>`<a href="#${h}" class="font-label text-label-lg uppercase py-gutter-xs ${i<4?"border-b border-outline-variant":""}">${t}</a>`).join("");
+$("#fnav").insertAdjacentHTML("beforeend",L.map(([h,t])=>`<a href="#${h}" class="font-body text-body-sm hover:text-muted-gold">${t}</a>`).join(""));
+$("#mbtn").innerHTML=IC(I.menu);$("#lbx").innerHTML=IC(I.x);$("#arr0").innerHTML=IC(I.r);$("#rp").innerHTML=IC(I.l);$("#rn").innerHTML=IC(I.r);
+$("#mbtn").onclick=()=>{const h=$("#mmenu").classList.toggle("hidden");$("#mbtn").setAttribute("aria-expanded",String(!h))};
+$$("#mnav a").forEach(a=>a.onclick=()=>{$("#mmenu").classList.add("hidden");$("#mbtn").setAttribute("aria-expanded","false")});
+const hd=$("#site-header");const sc=()=>{const s=scrollY>40;hd.classList.toggle("bg-transparent",!s);hd.classList.toggle("text-pure-white",!s);["bg-surface","text-on-surface","border-b","border-outline-variant"].forEach(c=>hd.classList.toggle(c,s))};
+addEventListener("scroll",sc,{passive:true});sc();
+/* contact + footer fills */
+const wa=`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(CONFIG.waMessage)}`;
+$("#wa").href=wa;$("#cwa").href=wa;$("#cwa").textContent=CONFIG.phoneLabel;$("#cmail").href="mailto:"+CONFIG.email;$("#cmail").textContent=CONFIG.email;
+$("#fmail").textContent=CONFIG.email;$("#fphone").textContent=CONFIG.phoneLabel;
+$("#soc").innerHTML=Object.entries(CONFIG.social).map(([k,v])=>`<a href="${v}" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm uppercase text-on-surface-dark-muted hover:text-muted-gold">${k}</a>`).join("");
+$("#heroimg").src=ph(28,"16/9",1);$("#aboutimg").src=ph(30,"3/4",3);$("#acimg").src=ph(36,"4/3",2);$("#ravatar").src=ph(30,"1/1",1);
+/* portfolio */
+const fig=(p,i,cls,flat)=>{const [c,t,al,a,,h]=p;const src=p[6]||ph(h,a,i);const ar=flat?"":`aspect-[${a.replace("/","/")}] ${a=="16/9"?"max-h-[540px]":""}`;
+ return`<figure data-i="${i}" class="pi ${cls} group relative overflow-hidden bg-surface-container cursor-pointer ${flat?"mb-gutter-lg break-inside-avoid":""}"><div class="${ar} overflow-hidden"><img src="${src}" alt="${al} (placeholder)" ${i>1?'loading="lazy"':""} width="${A[a][0]}" height="${A[a][1]}" class="w-full ${flat?"h-auto":"h-full object-cover"} transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105"></div>
+ <figcaption class="absolute inset-0 bg-gradient-to-t from-charcoal-black/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-surface-enter flex flex-col justify-end p-gutter-lg text-pure-white"><span class="font-label text-label-sm uppercase text-muted-gold">${LAB[c]}</span><span class="font-headline text-headline-sm">${t}</span></figcaption></figure>`};
+let cur="all",list=[];
+function draw(){const g=$("#grid");
+ if(cur=="all"){list=P.map((p,i)=>i);const f=i=>fig(P[i],i,P[i][4]);
+  g.className="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-start";
+  g.innerHTML=f(0)+`<div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-12 gap-gutter-lg">${f(1)+f(2)+f(3)}</div>`+[4,5,6,7,8,9,10].map(f).join("");}
+ else{list=P.map((p,i)=>i).filter(i=>P[i][0]==cur);g.className="columns-1 sm:columns-2 lg:columns-3 gap-gutter-lg";g.innerHTML=list.map(i=>fig(P[i],i,"",true)).join("")}}
+$("#tabs").innerHTML=Object.keys(CATS).map(k=>`<button role="tab" type="button" data-f="${k}" aria-selected="${k=="all"}" class="tab pb-gutter-md border-b-2 uppercase tracking-widest transition-colors duration-state-change ${k=="all"?"border-muted-gold text-on-surface":"border-transparent text-on-surface-variant hover:text-on-surface"}"><span class="font-label text-label-lg">${k=="all"?"All Works":CATS[k][0]}</span></button>`).join("");
+$("#tabs").onclick=e=>{const b=e.target.closest(".tab");if(!b)return;cur=b.dataset.f;
+ $$(".tab").forEach(t=>{const on=t==b;t.setAttribute("aria-selected",on);t.classList.toggle("border-muted-gold",on);t.classList.toggle("text-on-surface",on);t.classList.toggle("border-transparent",!on);t.classList.toggle("text-on-surface-variant",!on)});
+ $("#ptitle").textContent=CATS[cur][0];$("#pdesc").textContent=CATS[cur][1];
+ const g=$("#grid");g.classList.add("fade");setTimeout(()=>{draw();g.classList.remove("fade")},300)};
+$("#pdesc").textContent=CATS.all[1];draw();
+/* lightbox */
+let li=0;const lb=$("#lb");
+function show(n){li=(n+list.length)%list.length;const p=P[list[li]];$("#lbi").src=$$("#grid img")[li].src;$("#lbi").alt=p[2];$("#lbc").textContent=LAB[p[0]];$("#lbt").textContent=p[1]}
+$("#grid").onclick=e=>{const f=e.target.closest(".pi");if(!f)return;show(list.indexOf(+f.dataset.i));lb.classList.remove("hidden");document.body.style.overflow="hidden"};
+const closeLb=()=>{lb.classList.add("hidden");document.body.style.overflow=""};
+$("#lbx").onclick=closeLb;lb.onclick=e=>{if(e.target==lb)closeLb()};
+addEventListener("keydown",e=>{if(lb.classList.contains("hidden"))return;if(e.key=="Escape")closeLb();if(e.key=="ArrowLeft")show(li-1);if(e.key=="ArrowRight")show(li+1)});
+/* films */
+const pb=s=>`<span class="inline-flex items-center justify-center ${s} rounded-full border border-muted-gold bg-charcoal-black/75 text-pure-white transition-all duration-surface-enter group-hover:scale-110 group-hover:bg-muted-gold">${IC(I.play,1)}</span>`;
+const F=CONFIG.films,f0=F[0],fu=f=>f.url||CONFIG.filmUrl;
+$("#featured").innerHTML=`<a href="${fu(f0)}" target="_blank" rel="noopener noreferrer" aria-label="Watch featured wedding film ${f0.t} on YouTube" class="rv group relative block w-full aspect-[4/5] sm:aspect-[16/9] max-h-[640px] overflow-hidden bg-surface-dark-elevated"><img src="${ph(f0.h,"16/9",2)}" alt="Placeholder: ${f0.alt}" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-charcoal-black/95 via-charcoal-black/55 to-charcoal-black/35"></div>
+<div class="absolute inset-0 flex items-center justify-center">${pb("w-20 h-20")}</div>
+<div class="absolute bottom-0 left-0 right-0 p-gutter-xl flex flex-col md:flex-row md:items-end justify-between gap-gutter-md"><div class="flex flex-col gap-gutter-xs max-w-xl"><span class="font-label text-label-sm uppercase">${f0.m}</span><h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-pure-white">${f0.t}</h3><p class="font-body text-body-md">${f0.d}</p></div><span class="font-label text-label-lg uppercase text-muted-gold inline-flex items-center gap-gutter-xs">Watch on YouTube <span class="scale-75">${IC(I.ext)}</span></span></div></a>`;
+$("#films").innerHTML=F.slice(1).map((f,i)=>`<a href="${fu(f)}" target="_blank" rel="noopener noreferrer" aria-label="Watch ${f.t} on YouTube" class="rv group flex flex-col gap-gutter-md"><div class="relative aspect-video overflow-hidden bg-surface-dark-elevated"><img src="${ph(f.h,"16/9",i)}" alt="Placeholder: ${f.alt}" loading="lazy" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105"><div class="absolute inset-0 bg-charcoal-black/30 group-hover:bg-charcoal-black/15 transition-colors duration-state-change flex items-center justify-center">${pb("w-12 h-12")}</div></div><div class="flex flex-col gap-gutter-xs"><span class="font-label text-label-sm uppercase text-muted-gold">${f.m}</span><h4 class="font-headline text-headline-sm text-pure-white group-hover:text-muted-gold transition-colors duration-state-change">${f.t}</h4></div></a>`).join("");
+/* reviews */
+let ri=0;function rr(){const r=CONFIG.reviews[ri],s=$("#rslide");s.style.opacity=0;setTimeout(()=>{$("#rq").textContent="“"+r.q+"”";$("#rname").textContent=r.n;$("#rcat").textContent=r.c;s.style.opacity=1},220)}
+$("#rp").onclick=()=>{ri=(ri+2)%3;rr()};$("#rn").onclick=()=>{ri=(ri+1)%3;rr()};
+$("#rq").textContent="“"+CONFIG.reviews[0].q+"”";$("#rname").textContent=CONFIG.reviews[0].n;$("#rcat").textContent=CONFIG.reviews[0].c;
+/* contact form */
+const fl=(l,n,x,sp)=>`<label class="${sp||""} flex flex-col gap-gutter-xs"><span class="font-label text-label-lg uppercase">${l}</span>${x}<span class="err" data-e="${n}"></span></label>`;
+const ic="w-full bg-surface-container-lowest text-on-surface border border-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md placeholder:text-on-surface-variant focus:border-muted-gold focus:outline-none";
+$("#cf").innerHTML=fl("Name","name",`<input name="name" autocomplete="name" placeholder="Your full name" class="${ic}">`)+fl("Email","email",`<input name="email" type="email" autocomplete="email" placeholder="you@domain.com" class="${ic}">`)+fl("Phone Number","phone",`<input name="phone" type="tel" autocomplete="tel" placeholder="+91 00000 00000" class="${ic}">`)+
+ fl("Event Type","type",`<select name="type" class="${ic}">${["Wedding Photography & Film","Portrait Photography","Fashion Photography","Food Photography","College Events","Archicraft Collaboration"].map(o=>`<option>${o}</option>`).join("")}</select>`)+
+ fl("Message","msg",`<textarea name="msg" rows="4" placeholder="Tell us about your event, dates, and vision..." class="${ic}"></textarea>`,"sm:col-span-2")+
+ `<div class="sm:col-span-2 flex flex-wrap items-center gap-gutter-md pt-gutter-sm"><button type="submit" class="px-gutter-xl py-gutter-md bg-primary text-on-primary rounded-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-muted-gold hover:text-charcoal-black"><span class="font-label text-label-lg">Start Your Story With Us</span></button><span id="fs" role="status" class="hidden font-body text-body-sm text-secondary">Thank you — your inquiry has been noted.</span></div>`;
+$("#cf").onsubmit=e=>{e.preventDefault();const f=e.target,v=n=>f[n].value.trim();
+ const er={name:v("name")?"":"Please enter your name.",email:/^\S+@\S+\.\S+$/.test(v("email"))?"":"Please enter a valid email.",phone:!v("phone")||/^[+\d][\d\s()-]{6,}$/.test(v("phone"))?"":"Please enter a valid phone number.",msg:v("msg").length>9?"":"Please tell us a little more."};
+ let ok=true;$$(".err").forEach(s=>{const m=er[s.dataset.e]||"";s.textContent=m;if(m)ok=false});
+ $("#fs").classList.toggle("hidden",!ok);if(ok)f.reset()};
+/* reveal + loader */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+$$(".rv").forEach(el=>io.observe(el));
+addEventListener("load",()=>setTimeout(()=>$("#loader").classList.add("off"),500));
+</script>
+</body>
+</html>
